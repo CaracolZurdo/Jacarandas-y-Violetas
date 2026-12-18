@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jacarandas y Violetas</title>
+  <meta name="description" content="Colectivo de gestión y difusión de proyectos artísticos dirigidos a artistas emergentes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lekton:wght@400;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ MENÚ ============ -->
+  <header class="menu">
+    <a href="#inicio" class="menu-logo">Jacarandas y Violetas</a>
+    <button class="menu-boton" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="menu-enlaces" id="menu-enlaces">
+      <a href="#quienes-somos">Quiénes somos</a>
+      <a href="#portafolio">Portafolio</a>
+      <a href="#convocatoria">Última convocatoria</a>
+      <a href="#carpeta">Carpeta colectiva</a>
+      <a href="#equipo">Nuestro equipo</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ 1. PORTADA ============ -->
+    <section id="inicio" class="portada">
+      <img src="imagenes/jacarandas.png" alt="Ramo de jacarandas y violetas" class="portada-ramo">
+      <h1>Jacarandas y Violetas</h1>
+      <p class="portada-lema">Colectivo de gestión y difusión de proyectos artísticos dirigidos a artistas emergentes</p>
+
+      <!-- Cambia los # por tus ligas reales -->
+      <div class="redes">
+        <a href="https://www.instagram.com/TU_USUARIO" aria-label="Instagram" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://wa.me/52XXXXXXXXXX" aria-label="WhatsApp" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="mailto:tucorreo@ejemplo.com" aria-label="Correo">Correo</a>
+      </div>
+
+      <div class="portada-botones">
+        <a class="boton verde" href="#quienes-somos">Quiénes somos</a>
+        <a class="boton morado" href="#portafolio">Portafolio</a>
+        <a class="boton verde" href="#convocatoria">Última convocatoria</a>
+        <a class="boton morado" href="#carpeta">Carpeta colectiva</a>
+        <a class="boton verde" href="#equipo">Nuestro equipo</a>
+      </div>
+    </section>
+
+    <!-- ============ 2. QUIÉNES SOMOS ============ -->
+    <section id="quienes-somos" class="seccion quienes">
+      <div class="contenedor">
+        <h2>Quiénes somos</h2>
+        <p>La colectiva nace de nuestra propia experiencia como artistas y de las dificultades que encontramos para dar a conocer nuestro trabajo.</p>
+        <img src="imagenes/colectiva.jpg" alt="Integrantes de la colectiva" class="foto-ancha">
+        <p>Deseamos crear encuentros donde siempre tengamos algo que compartir…</p>
+      </div>
+      <div class="franja-oscura">
+        <div class="contenedor">
+          <p class="cifras">Desde 2024, hemos gestionado <strong>7 exposiciones</strong>, siendo 2026 nuestro año de mayor actividad, con 5 exposiciones, 2 de ellas realizadas de manera simultánea.</p>
+          <img src="imagenes/jacarandas.png" alt="" class="ramo-chico">
+          <p class="gracias">¡Gracias por creer en nosotres!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. PORTAFOLIO ============ -->
+    <section id="portafolio" class="seccion portafolio">
+      <div class="contenedor">
+        <h2>Portafolio</h2>
+        <p>Desde 2024, la colectiva ha desarrollado siete exposiciones y proyectos de difusión artística. Este portafolio contiene por categoría los proyectos realizados y las colaboraciones que han formado nuestra trayectoria.</p>
+
+        <div class="pestanas" role="tablist">
+          <button role="tab" class="pestana activa" data-panel="panel-playlist">Playlist en Canvas</button>
+          <button role="tab" class="pestana" data-panel="panel-individuales">Artistas individuales</button>
+          <button role="tab" class="pestana" data-panel="panel-colab">Colaboraciones</button>
+        </div>
+
+        <!-- Pestaña 1: Playlist en Canvas -->
+        <div class="panel activo" id="panel-playlist" role="tabpanel">
+          <article class="proyecto">
+            <img src="imagenes/proyectos/playlist-1.jpg" alt="Primera edición de Playlist en Canvas">
+            <div>
+              <p>El primer proyecto de la colectiva. Plantea crear una carpeta colectiva de artistas mujeres emergentes.</p>
+              <a class="boton rosa" href="#carpeta">Ver aquí</a>
+            </div>
+          </article>
+          <article class="proyecto">
+            <img src="imagenes/proyectos/playlist-2.jpg" alt="Segunda edición de Playlist en Canvas">
+            <div>
+              <p>Playlist en Canvas vuelve con una nueva edición en marco del 8M con dos sedes.</p>
+              <a class="boton rosa" href="#exposicion">Ver aquí</a>
+            </div>
+          </article>
+          <article class="proyecto">
+            <img src="imagenes/proyectos/playlist-3.jpg" alt="Última edición de Playlist en Canvas">
+            <div>
+              <p>La última edición de Playlist en Canvas reunió y festejó la comunidad creada por el proyecto.</p>
+              <a class="boton rosa" href="#artistas">Ver aquí</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Pestaña 2: Artistas individuales (se llena sola desde script.js) -->
+        <div class="panel" id="panel-individuales" role="tabpanel">
+          <p>Toca el retrato de cada artista para conocer su trabajo.</p>
+          <div class="mosaico" id="artistas"></div>
+        </div>
+
+        <!-- Pestaña 3: Colaboraciones -->
+        <div class="panel" id="panel-colab" role="tabpanel">
+          <article class="proyecto">
+            <img src="imagenes/proyectos/colaboracion-1.jpg" alt="Colaboración">
+            <div>
+              <p>Describe aquí la colaboración: con quién fue, cuándo y qué se hizo.</p>
+              <a class="boton rosa" href="https://ejemplo.com" target="_blank" rel="noopener">Publicación de Cafesino</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. EXPOSICIÓN: ARTE DE TODAS ============ -->
+    <section id="exposicion" class="seccion exposicion">
+      <div class="contenedor">
+        <h2 class="titulo-expo">Arte de todas</h2>
+        <p class="resistencia">resistencia de todas.</p>
+        <p>La segunda exposición de Playlist en Canvas: la muestra reúne obras de pintura mexicana emergente de la Ciudad de México y el Área Metropolitana. A través de la pintura, cada artista comparte su perspectiva del mundo, creando un espacio colectivo que busca dar visibilidad a sus experiencias y propuestas artísticas.</p>
+        <div class="galeria">
+          <img src="imagenes/exposiciones/arte-de-todas-1.jpg" alt="Inauguración de Arte de todas">
+          <img src="imagenes/exposiciones/arte-de-todas-2.jpg" alt="Artistas durante la exposición">
+          <img src="imagenes/exposiciones/arte-de-todas-3.jpg" alt="Obra expuesta">
+          <img src="imagenes/exposiciones/arte-de-todas-4.jpg" alt="Público en la exposición">
+        </div>
+        <p>Esta exposición es nuestro mejor medio de rebeldía, es ocupar estos espacios para exponer nuestros discursos y vivencias.</p>
+        <p>Estar aquí, hoy, es reunir las cuerpas y crear conversación entre nosotras y para todas.</p>
+        <p>En esta ocasión contamos con 7 artistas que decidieron reunirse a compartir sus experiencias alrededor de la vivencia como mujeres.</p>
+        <a class="boton azul" href="#portafolio" data-abrir="panel-individuales">Conoce a las artistas</a>
+
+        <p>Su segunda edición se llevó a cabo en la galería Cafesino y contó con 8 artistas expositoras. Ambas exposiciones fueron en el marco del día de la mujer.</p>
+        <a class="boton azul" href="https://ejemplo.com" target="_blank" rel="noopener">Publicación de Cafesino</a>
+      </div>
+    </section>
+
+    <!-- ============ 5. ÚLTIMA CONVOCATORIA ============ -->
+    <section id="convocatoria" class="seccion convocatoria">
+      <div class="contenedor">
+        <h2>Última convocatoria</h2>
+        <img src="imagenes/convocatoria.jpg" alt="Cartel de la última convocatoria" class="foto-ancha">
+        <p>Escribe aquí las fechas, requisitos y cómo participar.</p>
+        <a class="boton rosa" href="https://ejemplo.com/formulario" target="_blank" rel="noopener">Inscríbete aquí</a>
+      </div>
+    </section>
+
+    <!-- ============ 6. CARPETA COLECTIVA ============ -->
+    <section id="carpeta" class="seccion carpeta">
+      <div class="contenedor">
+        <h2>Carpeta colectiva</h2>
+        <p>¡Bienvenidas a la carpeta colectiva Playlist en Canvas!</p>
+        <img src="imagenes/carpeta.jpg" alt="Inauguración de la carpeta colectiva" class="foto-ancha">
+        <p>Recordemos quiénes somos: jóvenes adultas, mexicanas, del siglo XXI. Que sea importante para nosotras y para ellos.</p>
+        <a class="boton azul" href="https://ejemplo.com/carpeta" target="_blank" rel="noopener">Abrir la carpeta</a>
+      </div>
+    </section>
+
+    <!-- ============ 7. NUESTRO EQUIPO ============ -->
+    <section id="equipo" class="seccion equipo">
+      <div class="contenedor">
+        <h2>Nuestro equipo</h2>
+        <div class="tarjetas">
+          <!-- Copia y pega un bloque <article> por cada integrante -->
+          <article class="tarjeta">
+            <img src="imagenes/equipo/integrante-1.jpg" alt="Nombre de la integrante">
+            <h3>Nombre</h3>
+            <p>Su rol en la colectiva.</p>
+            <a href="https://www.instagram.com/usuario" target="_blank" rel="noopener">Instagram</a>
+          </article>
+          <article class="tarjeta">
+            <img src="imagenes/equipo/integrante-2.jpg" alt="Nombre de la integrante">
+            <h3>Nombre</h3>
+            <p>Su rol en la colectiva.</p>
+            <a href="https://www.instagram.com/usuario" target="_blank" rel="noopener">Instagram</a>
+          </article>
+          <article class="tarjeta">
+            <img src="imagenes/equipo/integrante-3.jpg" alt="Nombre de la integrante">
+            <h3>Nombre</h3>
+            <p>Su rol en la colectiva.</p>
+            <a href="https://www.instagram.com/usuario" target="_blank" rel="noopener">Instagram</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <p>Jacarandas y Violetas · 2024–2026</p>
+    <a href="#inicio">Volver al inicio</a>
+  </footer>
+
+  <!-- Ficha de cada artista (ventana emergente) -->
+  <dialog id="ficha" aria-labelledby="ficha-nombre">
+    <button class="ficha-cerrar" aria-label="Cerrar">×</button>
+    <div class="ficha-cuerpo">
+      <img id="ficha-foto" alt="">
+      <h3 id="ficha-nombre"></h3>
+      <p id="ficha-texto"></p>
+      <a id="ficha-ig" class="boton rosa" target="_blank" rel="noopener">Visita el Instagram de la artista</a>
+      <div id="ficha-obras" class="galeria"></div>
+      <div class="ficha-nav">
+        <button id="ficha-anterior" class="boton azul">Anterior</button>
+        <button id="ficha-siguiente" class="boton azul">Siguiente</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
